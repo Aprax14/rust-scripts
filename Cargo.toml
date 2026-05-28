@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "ics-filter",
+]
+resolver = "2"
+
+[workspace.dependencies]
+clap = { version = "4", features = ["derive"] }
+jiff = "0.2"
